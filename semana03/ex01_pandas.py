@@ -15,8 +15,8 @@ mais_caros = df[df['valor'] > 20] # cria um novo DataFrame com os valores maiore
 print(f"DataFrame com os valores maiores que 20:\n{mais_caros}") # mostra o novo DataFrame
 print(f"Número de linhas do DataFrame 'mais_caros': {len(mais_caros)}") # mostra o número de linhas do novo DataFrame
 
-maiores_qtds = df[df['qtd'] >= 2] # cria um novo DataFrame com as quantidades maiores que 2
-print(f"DataFrame com as quantidades maiores que 2:\n{maiores_qtds}") # mostra o novo DataFrame
+maiores_qtds = df[df['qtd'] >= 2] # cria um novo DataFrame com as quantidades maiores ou iguais a 2
+print(f"DataFrame com as quantidades maiores ou iguais a 2:\n{maiores_qtds}") # mostra o novo DataFrame
 print(f"Número de linhas do DataFrame 'maiores_qtds': {len(maiores_qtds)}") # mostra o número de linhas do novo DataFrame
 
 df['total'] = df['valor'] * df['qtd'] # cria uma nova coluna 'total' com o valor total de cada venda
