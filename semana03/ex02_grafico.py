@@ -5,11 +5,12 @@ df = pd.read_csv('semana02/vendas.csv')
 
 df['total'] = df['qtd'] * df['valor']
 
+
+##criando grafico por produto
+
 agrupado_produto = df.groupby('produto')['total'].sum().reset_index(name='total')
-
-print(agrupado_produto)
-
-agrupado_produto.plot(x='produto',y='total', kind = 'bar', legend = False)
+agrupado_produto = agrupado_produto.sort_values('total', ascending=True)
+agrupado_produto.plot(x='produto',y='total', kind = 'barh', legend = False)
 plt.title('Total por Produto')
 plt.ylabel('Valor')
 plt.tight_layout()
