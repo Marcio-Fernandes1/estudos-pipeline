@@ -1,0 +1,501 @@
+data,cidade,cep,vendedor,canal,categoria,produto,qtd,valor
+2026-10-01,Belo Horizonte,30130-010,Carla,site,Papelaria,caneta,9,3.50
+2026-10-01,Campinas,13010-001,Bruno,loja,Monitores,monitor,10,899.00
+2026-10-01,Campinas,13010-001,Carla,telefone,Periféricos,mouse,10,49.90
+2026-10-01,Campinas,13010-001,Elisa,loja,Periféricos,mouse,4,49.90
+2026-10-01,Curitiba,80020-310,Elisa,telefone,Cabos,cabo,9,15.90
+2026-10-01,São Paulo,01001-000,Bruno,telefone,Periféricos,teclado,3,89.90
+2026-10-02,Curitiba,80020-310,Elisa,loja,Cabos,cabo,5,15.90
+2026-10-03,Curitiba,80020-310,Diego,loja,Monitores,suporte,7,119.00
+2026-10-04,Belo Horizonte,30130-010,Bruno,telefone,Periféricos,teclado,3,89.90
+2026-10-04,Campinas,13010-001,Bruno,telefone,Papelaria,caderno,2,18.50
+2026-10-04,Campinas,13010-001,Elisa,site,Cabos,cabo,9,15.90
+2026-10-04,Campinas,13010-001,Fábio,loja,Cabos,cabo,5,15.90
+2026-10-04,Curitiba,80020-310,Bruno,telefone,Periféricos,headset,4,129.90
+2026-10-04,São Paulo,01001-000,Diego,telefone,Monitores,suporte,9,119.00
+2026-10-04,São Paulo,01001-000,Elisa,site,Cabos,adaptador,2,29.90
+2026-10-05,Belo Horizonte,30130-010,Diego,site,Cabos,cabo,5,15.90
+2026-10-05,Campinas,13010-001,Fábio,loja,Monitores,monitor,6,899.00
+2026-10-05,Campinas,13010-001,Fábio,site,Periféricos,mouse,9,49.90
+2026-10-05,Curitiba,80020-310,Elisa,loja,Monitores,monitor,9,899.00
+2026-10-05,Recife,50030-230,Bruno,telefone,Periféricos,teclado,6,89.90
+2026-10-06,Belo Horizonte,30130-010,Carla,telefone,Cabos,adaptador,9,29.90
+2026-10-06,Recife,50030-230,Fábio,site,Cabos,cabo,9,15.90
+2026-10-06,São Paulo,01001-000,Bruno,site,Papelaria,caderno,3,18.50
+2026-10-07,Belo Horizonte,30130-010,Bruno,site,Cabos,cabo,4,15.90
+2026-10-07,Campinas,13010-001,Bruno,telefone,Periféricos,teclado,5,89.90
+2026-10-07,Campinas,13010-001,Diego,loja,Cabos,adaptador,1,29.90
+2026-10-07,Campinas,13010-001,Diego,site,Cabos,cabo,4,15.90
+2026-10-07,Campinas,13010-001,Diego,telefone,Periféricos,headset,9,129.90
+2026-10-07,São Paulo,01001-000,Diego,site,Cabos,adaptador,4,29.90
+2026-10-08,Campinas,13010-001,Fábio,site,Papelaria,caneta,2,3.50
+2026-10-08,Curitiba,80020-310,Elisa,site,Monitores,suporte,6,119.00
+2026-10-08,São Paulo,01001-000,Ana,site,Monitores,suporte,1,119.00
+2026-10-08,São Paulo,01001-000,Fábio,site,Periféricos,mouse,4,49.90
+2026-10-09,Belo Horizonte,30130-010,Elisa,site,Monitores,suporte,9,119.00
+2026-10-09,Campinas,13010-001,Elisa,loja,Monitores,monitor,9,899.00
+2026-10-09,Campinas,13010-001,Elisa,telefone,Cabos,cabo,8,15.90
+2026-10-09,Campinas,13010-001,Fábio,site,Monitores,suporte,8,119.00
+2026-10-09,Curitiba,80020-310,Elisa,loja,Monitores,monitor,3,899.00
+2026-10-09,São Paulo,01001-000,Diego,site,Cabos,cabo,7,15.90
+2026-10-09,São Paulo,01001-000,Diego,site,Papelaria,caneta,7,3.50
+2026-10-10,Belo Horizonte,30130-010,Bruno,loja,Periféricos,teclado,2,89.90
+2026-10-10,Curitiba,80020-310,Elisa,site,Monitores,suporte,7,119.00
+2026-10-10,Recife,50030-230,Diego,telefone,Papelaria,caderno,5,18.50
+2026-10-11,Belo Horizonte,30130-010,Bruno,telefone,Periféricos,teclado,10,89.90
+2026-10-11,Campinas,13010-001,Bruno,site,Cabos,adaptador,7,29.90
+2026-10-11,Campinas,13010-001,Carla,loja,Monitores,suporte,1,119.00
+2026-10-11,Curitiba,80020-310,Bruno,site,Cabos,cabo,5,15.90
+2026-10-11,Curitiba,80020-310,Carla,telefone,Monitores,suporte,9,119.00
+2026-10-11,Recife,50030-230,Elisa,telefone,Cabos,adaptador,1,29.90
+2026-10-11,São Paulo,01001-000,Carla,loja,Cabos,adaptador,5,29.90
+2026-10-11,São Paulo,01001-000,Elisa,loja,Cabos,adaptador,9,29.90
+2026-10-11,São Paulo,01001-000,Fábio,telefone,Monitores,monitor,2,899.00
+2026-10-12,Belo Horizonte,30130-010,Fábio,site,Monitores,monitor,3,899.00
+2026-10-12,Belo Horizonte,30130-010,Fábio,site,Papelaria,caderno,6,18.50
+2026-10-12,Recife,50030-230,Diego,telefone,Monitores,monitor,4,899.00
+2026-10-12,São Paulo,01001-000,Carla,telefone,Periféricos,teclado,6,89.90
+2026-10-12,São Paulo,01001-000,Elisa,site,Monitores,suporte,4,119.00
+2026-10-13,Belo Horizonte,30130-010,Fábio,site,Periféricos,mouse,5,49.90
+2026-10-13,Campinas,13010-001,Bruno,telefone,Cabos,adaptador,8,29.90
+2026-10-13,Campinas,13010-001,Carla,telefone,Monitores,suporte,6,119.00
+2026-10-13,Curitiba,80020-310,Ana,telefone,Periféricos,teclado,1,89.90
+2026-10-13,Recife,50030-230,Fábio,site,Monitores,suporte,7,119.00
+2026-10-14,Campinas,13010-001,Bruno,site,Papelaria,caneta,8,3.50
+2026-10-14,Recife,50030-230,Diego,loja,Periféricos,teclado,2,89.90
+2026-10-14,Recife,50030-230,Fábio,site,Monitores,suporte,8,119.00
+2026-10-14,São Paulo,01001-000,Carla,telefone,Cabos,cabo,4,15.90
+2026-10-15,Belo Horizonte,30130-010,Carla,telefone,Cabos,cabo,7,15.90
+2026-10-15,Curitiba,80020-310,Fábio,site,Papelaria,caderno,10,18.50
+2026-10-15,Recife,50030-230,Carla,loja,Periféricos,mouse,1,49.90
+2026-10-16,Belo Horizonte,30130-010,Carla,site,Monitores,suporte,10,119.00
+2026-10-16,Campinas,13010-001,Bruno,site,Papelaria,caderno,8,18.50
+2026-10-16,Campinas,13010-001,Carla,telefone,Cabos,cabo,6,15.90
+2026-10-16,Curitiba,80020-310,Ana,site,Monitores,monitor,2,899.00
+2026-10-16,Curitiba,80020-310,Bruno,site,Papelaria,caderno,8,18.50
+2026-10-16,Recife,50030-230,Diego,site,Papelaria,caneta,9,3.50
+2026-10-17,Belo Horizonte,30130-010,Elisa,loja,Papelaria,caneta,10,3.50
+2026-10-17,Belo Horizonte,30130-010,Elisa,site,Papelaria,caneta,4,3.50
+2026-10-17,Campinas,13010-001,Ana,site,Papelaria,caderno,2,18.50
+2026-10-17,Campinas,13010-001,Diego,site,Cabos,adaptador,5,29.90
+2026-10-17,Recife,50030-230,Carla,site,Papelaria,caderno,1,18.50
+2026-10-18,Belo Horizonte,30130-010,Elisa,loja,Papelaria,caneta,10,3.50
+2026-10-18,Recife,50030-230,Carla,telefone,Cabos,cabo,8,15.90
+2026-10-19,Campinas,13010-001,Ana,site,Monitores,suporte,4,119.00
+2026-10-19,Campinas,13010-001,Carla,loja,Monitores,monitor,6,899.00
+2026-10-19,Curitiba,80020-310,Ana,site,Monitores,suporte,10,119.00
+2026-10-19,Curitiba,80020-310,Elisa,site,Monitores,suporte,6,119.00
+2026-10-19,Curitiba,80020-310,Elisa,telefone,Cabos,cabo,3,15.90
+2026-10-19,Curitiba,80020-310,Fábio,telefone,Cabos,adaptador,6,29.90
+2026-10-19,Recife,50030-230,Bruno,telefone,Cabos,adaptador,7,29.90
+2026-10-20,Belo Horizonte,30130-010,Carla,telefone,Papelaria,caneta,8,3.50
+2026-10-20,Campinas,13010-001,Elisa,site,Monitores,suporte,2,119.00
+2026-10-20,Curitiba,80020-310,Bruno,site,Cabos,cabo,4,15.90
+2026-10-20,Recife,50030-230,Ana,loja,Periféricos,teclado,4,89.90
+2026-10-20,Recife,50030-230,Bruno,telefone,Periféricos,headset,2,129.90
+2026-10-20,Recife,50030-230,Diego,site,Cabos,cabo,9,15.90
+2026-10-20,São Paulo,01001-000,Bruno,site,Papelaria,caderno,4,18.50
+2026-10-20,São Paulo,01001-000,Diego,loja,Periféricos,headset,10,129.90
+2026-10-21,Belo Horizonte,30130-010,Bruno,loja,Papelaria,caderno,7,18.50
+2026-10-21,Campinas,13010-001,Ana,loja,Monitores,suporte,8,119.00
+2026-10-21,Campinas,13010-001,Diego,loja,Papelaria,caderno,2,18.50
+2026-10-21,Campinas,13010-001,Elisa,site,Papelaria,caderno,8,18.50
+2026-10-21,Campinas,13010-001,Elisa,telefone,Cabos,cabo,3,15.90
+2026-10-21,Curitiba,80020-310,Bruno,site,Monitores,suporte,5,119.00
+2026-10-21,São Paulo,01001-000,Carla,loja,Periféricos,mouse,10,49.90
+2026-10-21,São Paulo,01001-000,Carla,telefone,Cabos,cabo,7,15.90
+2026-10-21,São Paulo,01001-000,Fábio,loja,Papelaria,caneta,4,3.50
+2026-10-22,Belo Horizonte,30130-010,Ana,telefone,Papelaria,caderno,4,18.50
+2026-10-22,Belo Horizonte,30130-010,Diego,loja,Papelaria,caderno,10,18.50
+2026-10-22,Belo Horizonte,30130-010,Fábio,loja,Cabos,cabo,10,15.90
+2026-10-22,Campinas,13010-001,Ana,site,Periféricos,headset,3,129.90
+2026-10-22,Campinas,13010-001,Carla,telefone,Monitores,monitor,1,899.00
+2026-10-22,Campinas,13010-001,Fábio,site,Periféricos,headset,8,129.90
+2026-10-22,Curitiba,80020-310,Ana,site,Cabos,adaptador,3,29.90
+2026-10-22,Curitiba,80020-310,Carla,telefone,Cabos,adaptador,9,29.90
+2026-10-22,Curitiba,80020-310,Fábio,telefone,Papelaria,caneta,10,3.50
+2026-10-22,Recife,50030-230,Ana,site,Monitores,suporte,1,119.00
+2026-10-22,São Paulo,01001-000,Ana,loja,Papelaria,caneta,9,3.50
+2026-10-22,São Paulo,01001-000,Elisa,telefone,Papelaria,caneta,4,3.50
+2026-10-23,Belo Horizonte,30130-010,Fábio,site,Periféricos,teclado,8,89.90
+2026-10-23,Recife,50030-230,Fábio,telefone,Cabos,cabo,4,15.90
+2026-10-23,São Paulo,01001-000,Carla,loja,Papelaria,caneta,1,3.50
+2026-10-24,Belo Horizonte,30130-010,Bruno,loja,Monitores,suporte,8,119.00
+2026-10-24,Belo Horizonte,30130-010,Bruno,telefone,Periféricos,headset,2,129.90
+2026-10-24,Belo Horizonte,30130-010,Carla,loja,Cabos,cabo,7,15.90
+2026-10-24,Campinas,13010-001,Ana,site,Periféricos,headset,4,129.90
+2026-10-24,Campinas,13010-001,Fábio,loja,Periféricos,mouse,10,49.90
+2026-10-24,Campinas,13010-001,Fábio,telefone,Monitores,suporte,6,119.00
+2026-10-24,Curitiba,80020-310,Diego,telefone,Monitores,suporte,10,119.00
+2026-10-24,São Paulo,01001-000,Fábio,loja,Cabos,cabo,10,15.90
+2026-10-24,São Paulo,01001-000,Fábio,telefone,Monitores,monitor,2,899.00
+2026-10-25,Belo Horizonte,30130-010,Ana,site,Cabos,cabo,3,15.90
+2026-10-25,Campinas,13010-001,Bruno,telefone,Cabos,adaptador,7,29.90
+2026-10-25,Campinas,13010-001,Carla,site,Papelaria,caneta,6,3.50
+2026-10-25,Curitiba,80020-310,Bruno,site,Periféricos,mouse,3,49.90
+2026-10-25,Curitiba,80020-310,Bruno,telefone,Cabos,cabo,4,15.90
+2026-10-26,Campinas,13010-001,Bruno,loja,Cabos,adaptador,2,29.90
+2026-10-26,Campinas,13010-001,Carla,site,Monitores,suporte,3,119.00
+2026-10-26,Recife,50030-230,Diego,loja,Periféricos,mouse,2,49.90
+2026-10-26,Recife,50030-230,Fábio,loja,Papelaria,caderno,7,18.50
+2026-10-27,Campinas,13010-001,Elisa,loja,Cabos,adaptador,9,29.90
+2026-10-27,Curitiba,80020-310,Fábio,telefone,Periféricos,headset,10,129.90
+2026-10-27,Recife,50030-230,Bruno,loja,Cabos,adaptador,1,29.90
+2026-10-28,Curitiba,80020-310,Carla,loja,Periféricos,headset,3,129.90
+2026-10-28,Recife,50030-230,Carla,telefone,Papelaria,caderno,4,18.50
+2026-10-28,São Paulo,01001-000,Ana,loja,Periféricos,mouse,1,49.90
+2026-10-29,Belo Horizonte,30130-010,Diego,site,Periféricos,teclado,2,89.90
+2026-10-29,Campinas,13010-001,Elisa,site,Papelaria,caderno,10,18.50
+2026-10-29,Recife,50030-230,Bruno,telefone,Periféricos,mouse,7,49.90
+2026-10-29,Recife,50030-230,Diego,site,Cabos,cabo,1,15.90
+2026-10-29,Recife,50030-230,Elisa,loja,Papelaria,caneta,3,3.50
+2026-10-30,Belo Horizonte,30130-010,Ana,site,Cabos,cabo,9,15.90
+2026-10-30,Belo Horizonte,30130-010,Ana,telefone,Periféricos,teclado,3,89.90
+2026-10-30,Belo Horizonte,30130-010,Carla,site,Periféricos,teclado,8,89.90
+2026-10-30,Belo Horizonte,30130-010,Elisa,loja,Monitores,suporte,7,119.00
+2026-10-30,Campinas,13010-001,Carla,loja,Periféricos,mouse,10,49.90
+2026-10-30,Campinas,13010-001,Fábio,loja,Papelaria,caneta,1,3.50
+2026-10-30,Curitiba,80020-310,Bruno,loja,Periféricos,mouse,1,49.90
+2026-10-30,Curitiba,80020-310,Elisa,telefone,Papelaria,caneta,9,3.50
+2026-10-31,Belo Horizonte,30130-010,Ana,telefone,Monitores,suporte,9,119.00
+2026-10-31,Belo Horizonte,30130-010,Carla,telefone,Periféricos,headset,1,129.90
+2026-10-31,Campinas,13010-001,Elisa,loja,Periféricos,teclado,8,89.90
+2026-10-31,Curitiba,80020-310,Elisa,telefone,Monitores,suporte,2,119.00
+2026-11-01,Campinas,13010-001,Elisa,site,Monitores,suporte,7,119.00
+2026-11-01,Curitiba,80020-310,Diego,site,Monitores,suporte,7,119.00
+2026-11-01,Recife,50030-230,Elisa,loja,Periféricos,headset,4,129.90
+2026-11-01,São Paulo,01001-000,Bruno,site,Monitores,monitor,3,899.00
+2026-11-01,São Paulo,01001-000,Bruno,site,Periféricos,teclado,3,89.90
+2026-11-02,Belo Horizonte,30130-010,Carla,loja,Papelaria,caneta,10,3.50
+2026-11-02,Belo Horizonte,30130-010,Fábio,telefone,Cabos,cabo,5,15.90
+2026-11-02,Campinas,13010-001,Elisa,loja,Cabos,adaptador,4,29.90
+2026-11-02,Campinas,13010-001,Elisa,loja,Periféricos,mouse,3,49.90
+2026-11-02,Campinas,13010-001,Elisa,site,Monitores,monitor,9,899.00
+2026-11-02,Campinas,13010-001,Fábio,site,Periféricos,mouse,10,49.90
+2026-11-02,Curitiba,80020-310,Bruno,telefone,Cabos,adaptador,1,29.90
+2026-11-02,Curitiba,80020-310,Elisa,loja,Papelaria,caderno,1,18.50
+2026-11-02,Curitiba,80020-310,Elisa,site,Cabos,cabo,10,15.90
+2026-11-02,São Paulo,01001-000,Elisa,telefone,Papelaria,caneta,10,3.50
+2026-11-03,Belo Horizonte,30130-010,Diego,loja,Cabos,cabo,9,15.90
+2026-11-03,Belo Horizonte,30130-010,Fábio,telefone,Cabos,adaptador,8,29.90
+2026-11-03,Belo Horizonte,30130-010,Fábio,telefone,Cabos,cabo,10,15.90
+2026-11-03,Campinas,13010-001,Ana,telefone,Periféricos,headset,6,129.90
+2026-11-03,Campinas,13010-001,Bruno,loja,Cabos,adaptador,5,29.90
+2026-11-03,Recife,50030-230,Bruno,loja,Cabos,adaptador,4,29.90
+2026-11-03,Recife,50030-230,Diego,telefone,Periféricos,mouse,5,49.90
+2026-11-03,Recife,50030-230,Fábio,site,Periféricos,mouse,10,49.90
+2026-11-04,Belo Horizonte,30130-010,Diego,telefone,Cabos,cabo,8,15.90
+2026-11-04,Recife,50030-230,Fábio,telefone,Papelaria,caderno,6,18.50
+2026-11-05,Campinas,13010-001,Elisa,telefone,Cabos,adaptador,1,29.90
+2026-11-05,São Paulo,01001-000,Ana,site,Monitores,suporte,8,119.00
+2026-11-05,São Paulo,01001-000,Elisa,site,Periféricos,teclado,1,89.90
+2026-11-06,Curitiba,80020-310,Bruno,telefone,Cabos,adaptador,7,29.90
+2026-11-06,Curitiba,80020-310,Diego,loja,Papelaria,caderno,6,18.50
+2026-11-06,São Paulo,01001-000,Bruno,loja,Cabos,cabo,8,15.90
+2026-11-08,Belo Horizonte,30130-010,Elisa,site,Cabos,cabo,5,15.90
+2026-11-08,Campinas,13010-001,Ana,loja,Papelaria,caderno,2,18.50
+2026-11-08,Campinas,13010-001,Ana,loja,Periféricos,mouse,7,49.90
+2026-11-08,Curitiba,80020-310,Elisa,telefone,Periféricos,mouse,5,49.90
+2026-11-08,Recife,50030-230,Bruno,site,Periféricos,headset,4,129.90
+2026-11-08,Recife,50030-230,Carla,site,Monitores,suporte,7,119.00
+2026-11-08,São Paulo,01001-000,Ana,site,Cabos,adaptador,6,29.90
+2026-11-08,São Paulo,01001-000,Elisa,loja,Papelaria,caderno,9,18.50
+2026-11-08,São Paulo,01001-000,Elisa,telefone,Papelaria,caderno,2,18.50
+2026-11-09,Belo Horizonte,30130-010,Diego,loja,Papelaria,caderno,2,18.50
+2026-11-09,Belo Horizonte,30130-010,Diego,telefone,Periféricos,teclado,1,89.90
+2026-11-09,Campinas,13010-001,Elisa,site,Papelaria,caneta,6,3.50
+2026-11-09,Curitiba,80020-310,Ana,telefone,Papelaria,caneta,10,3.50
+2026-11-09,Curitiba,80020-310,Fábio,loja,Periféricos,headset,9,129.90
+2026-11-09,Recife,50030-230,Bruno,loja,Monitores,monitor,7,899.00
+2026-11-09,Recife,50030-230,Bruno,site,Monitores,monitor,7,899.00
+2026-11-09,São Paulo,01001-000,Elisa,site,Periféricos,headset,6,129.90
+2026-11-09,São Paulo,01001-000,Elisa,telefone,Periféricos,headset,1,129.90
+2026-11-10,Belo Horizonte,30130-010,Bruno,loja,Periféricos,mouse,8,49.90
+2026-11-10,Campinas,13010-001,Bruno,loja,Cabos,cabo,4,15.90
+2026-11-10,Campinas,13010-001,Carla,telefone,Monitores,monitor,2,899.00
+2026-11-10,Curitiba,80020-310,Elisa,telefone,Cabos,cabo,3,15.90
+2026-11-10,São Paulo,01001-000,Bruno,site,Papelaria,caderno,4,18.50
+2026-11-10,São Paulo,01001-000,Carla,telefone,Periféricos,mouse,9,49.90
+2026-11-10,São Paulo,01001-000,Elisa,loja,Periféricos,headset,10,129.90
+2026-11-11,Campinas,13010-001,Diego,telefone,Papelaria,caderno,8,18.50
+2026-11-11,Curitiba,80020-310,Carla,site,Periféricos,mouse,6,49.90
+2026-11-11,Curitiba,80020-310,Carla,telefone,Cabos,adaptador,7,29.90
+2026-11-11,São Paulo,01001-000,Ana,telefone,Papelaria,caderno,4,18.50
+2026-11-11,São Paulo,01001-000,Elisa,telefone,Monitores,suporte,2,119.00
+2026-11-12,Belo Horizonte,30130-010,Ana,telefone,Papelaria,caderno,4,18.50
+2026-11-12,Belo Horizonte,30130-010,Carla,loja,Cabos,cabo,4,15.90
+2026-11-12,Belo Horizonte,30130-010,Diego,telefone,Periféricos,teclado,7,89.90
+2026-11-12,Belo Horizonte,30130-010,Fábio,telefone,Cabos,adaptador,3,29.90
+2026-11-12,Curitiba,80020-310,Fábio,loja,Papelaria,caneta,2,3.50
+2026-11-12,São Paulo,01001-000,Elisa,telefone,Periféricos,mouse,5,49.90
+2026-11-13,Belo Horizonte,30130-010,Carla,telefone,Periféricos,teclado,3,89.90
+2026-11-13,Curitiba,80020-310,Carla,site,Periféricos,mouse,7,49.90
+2026-11-13,Recife,50030-230,Diego,telefone,Cabos,cabo,10,15.90
+2026-11-13,Recife,50030-230,Elisa,loja,Monitores,monitor,8,899.00
+2026-11-13,São Paulo,01001-000,Ana,loja,Papelaria,caderno,1,18.50
+2026-11-13,São Paulo,01001-000,Ana,site,Cabos,cabo,8,15.90
+2026-11-13,São Paulo,01001-000,Carla,telefone,Monitores,suporte,5,119.00
+2026-11-13,São Paulo,01001-000,Diego,loja,Cabos,cabo,4,15.90
+2026-11-13,São Paulo,01001-000,Diego,site,Papelaria,caneta,6,3.50
+2026-11-13,São Paulo,01001-000,Elisa,site,Periféricos,headset,5,129.90
+2026-11-13,São Paulo,01001-000,Fábio,telefone,Cabos,cabo,2,15.90
+2026-11-14,Belo Horizonte,30130-010,Carla,loja,Cabos,cabo,8,15.90
+2026-11-14,Belo Horizonte,30130-010,Elisa,loja,Cabos,cabo,4,15.90
+2026-11-14,Campinas,13010-001,Elisa,loja,Cabos,cabo,5,15.90
+2026-11-14,São Paulo,01001-000,Ana,telefone,Cabos,adaptador,8,29.90
+2026-11-15,Belo Horizonte,30130-010,Ana,loja,Papelaria,caneta,3,3.50
+2026-11-15,Belo Horizonte,30130-010,Fábio,loja,Cabos,adaptador,2,29.90
+2026-11-15,Campinas,13010-001,Carla,loja,Papelaria,caneta,8,3.50
+2026-11-15,Curitiba,80020-310,Ana,loja,Periféricos,teclado,2,89.90
+2026-11-15,Curitiba,80020-310,Bruno,site,Periféricos,headset,6,129.90
+2026-11-15,São Paulo,01001-000,Bruno,telefone,Papelaria,caneta,1,3.50
+2026-11-15,São Paulo,01001-000,Carla,telefone,Cabos,cabo,6,15.90
+2026-11-15,São Paulo,01001-000,Diego,telefone,Monitores,suporte,3,119.00
+2026-11-16,Belo Horizonte,30130-010,Diego,loja,Monitores,suporte,5,119.00
+2026-11-16,Recife,50030-230,Fábio,site,Monitores,suporte,1,119.00
+2026-11-16,São Paulo,01001-000,Diego,telefone,Cabos,adaptador,4,29.90
+2026-11-17,Campinas,13010-001,Elisa,site,Periféricos,teclado,10,89.90
+2026-11-17,Campinas,13010-001,Fábio,site,Cabos,adaptador,6,29.90
+2026-11-17,Campinas,13010-001,Fábio,telefone,Cabos,cabo,10,15.90
+2026-11-17,Curitiba,80020-310,Carla,telefone,Papelaria,caderno,5,18.50
+2026-11-17,Curitiba,80020-310,Elisa,loja,Cabos,adaptador,5,29.90
+2026-11-17,Recife,50030-230,Carla,telefone,Papelaria,caneta,2,3.50
+2026-11-17,São Paulo,01001-000,Fábio,telefone,Cabos,cabo,7,15.90
+2026-11-18,Recife,50030-230,Ana,telefone,Papelaria,caneta,9,3.50
+2026-11-18,São Paulo,01001-000,Bruno,telefone,Papelaria,caderno,2,18.50
+2026-11-18,São Paulo,01001-000,Bruno,telefone,Papelaria,caderno,5,18.50
+2026-11-19,Belo Horizonte,30130-010,Ana,loja,Papelaria,caneta,9,3.50
+2026-11-19,Belo Horizonte,30130-010,Diego,loja,Papelaria,caneta,3,3.50
+2026-11-19,Campinas,13010-001,Elisa,site,Cabos,adaptador,7,29.90
+2026-11-19,Campinas,13010-001,Fábio,site,Papelaria,caneta,7,3.50
+2026-11-19,Recife,50030-230,Ana,telefone,Papelaria,caneta,4,3.50
+2026-11-19,Recife,50030-230,Bruno,loja,Periféricos,headset,6,129.90
+2026-11-20,Belo Horizonte,30130-010,Ana,site,Papelaria,caderno,7,18.50
+2026-11-20,Campinas,13010-001,Diego,telefone,Monitores,monitor,1,899.00
+2026-11-20,Campinas,13010-001,Fábio,loja,Periféricos,mouse,2,49.90
+2026-11-20,Curitiba,80020-310,Elisa,loja,Monitores,suporte,7,119.00
+2026-11-20,Recife,50030-230,Bruno,telefone,Papelaria,caderno,1,18.50
+2026-11-21,Belo Horizonte,30130-010,Ana,loja,Monitores,monitor,4,899.00
+2026-11-21,Belo Horizonte,30130-010,Ana,site,Papelaria,caneta,1,3.50
+2026-11-21,Belo Horizonte,30130-010,Carla,loja,Cabos,cabo,4,15.90
+2026-11-21,Belo Horizonte,30130-010,Diego,loja,Cabos,cabo,1,15.90
+2026-11-21,Campinas,13010-001,Carla,telefone,Cabos,cabo,6,15.90
+2026-11-21,Campinas,13010-001,Diego,site,Periféricos,headset,6,129.90
+2026-11-21,Campinas,13010-001,Fábio,site,Cabos,cabo,7,15.90
+2026-11-21,São Paulo,01001-000,Bruno,site,Monitores,suporte,8,119.00
+2026-11-22,Curitiba,80020-310,Diego,telefone,Monitores,suporte,5,119.00
+2026-11-22,São Paulo,01001-000,Ana,loja,Periféricos,teclado,3,89.90
+2026-11-22,São Paulo,01001-000,Bruno,telefone,Papelaria,caderno,8,18.50
+2026-11-22,São Paulo,01001-000,Bruno,telefone,Periféricos,headset,5,129.90
+2026-11-23,Campinas,13010-001,Ana,site,Monitores,monitor,5,899.00
+2026-11-23,Campinas,13010-001,Ana,site,Papelaria,caderno,3,18.50
+2026-11-23,Recife,50030-230,Carla,telefone,Cabos,adaptador,7,29.90
+2026-11-23,São Paulo,01001-000,Ana,site,Periféricos,teclado,9,89.90
+2026-11-23,São Paulo,01001-000,Fábio,site,Monitores,suporte,10,119.00
+2026-11-24,Belo Horizonte,30130-010,Ana,site,Periféricos,headset,5,129.90
+2026-11-24,Belo Horizonte,30130-010,Diego,site,Periféricos,headset,2,129.90
+2026-11-24,Belo Horizonte,30130-010,Elisa,telefone,Monitores,monitor,1,899.00
+2026-11-24,Campinas,13010-001,Carla,loja,Papelaria,caderno,2,18.50
+2026-11-24,Campinas,13010-001,Diego,loja,Periféricos,headset,1,129.90
+2026-11-24,Campinas,13010-001,Diego,site,Periféricos,teclado,6,89.90
+2026-11-24,Campinas,13010-001,Elisa,loja,Monitores,monitor,5,899.00
+2026-11-25,Campinas,13010-001,Ana,telefone,Cabos,cabo,6,15.90
+2026-11-25,Campinas,13010-001,Elisa,loja,Cabos,adaptador,10,29.90
+2026-11-25,Curitiba,80020-310,Carla,site,Cabos,adaptador,7,29.90
+2026-11-25,Recife,50030-230,Carla,site,Periféricos,mouse,3,49.90
+2026-11-26,Belo Horizonte,30130-010,Carla,site,Periféricos,headset,10,129.90
+2026-11-26,Campinas,13010-001,Bruno,site,Periféricos,teclado,2,89.90
+2026-11-26,Recife,50030-230,Fábio,telefone,Cabos,adaptador,8,29.90
+2026-11-26,São Paulo,01001-000,Bruno,site,Periféricos,mouse,8,49.90
+2026-11-26,São Paulo,01001-000,Fábio,telefone,Cabos,cabo,4,15.90
+2026-11-27,Belo Horizonte,30130-010,Bruno,site,Papelaria,caneta,1,3.50
+2026-11-27,Campinas,13010-001,Bruno,site,Papelaria,caneta,5,3.50
+2026-11-27,Campinas,13010-001,Diego,telefone,Periféricos,headset,10,129.90
+2026-11-27,Curitiba,80020-310,Elisa,loja,Monitores,monitor,9,899.00
+2026-11-27,Recife,50030-230,Elisa,site,Periféricos,headset,2,129.90
+2026-11-28,Campinas,13010-001,Ana,site,Monitores,suporte,8,119.00
+2026-11-28,Campinas,13010-001,Carla,site,Papelaria,caderno,5,18.50
+2026-11-28,Curitiba,80020-310,Carla,site,Papelaria,caneta,6,3.50
+2026-11-28,Curitiba,80020-310,Carla,telefone,Cabos,cabo,3,15.90
+2026-11-28,Curitiba,80020-310,Elisa,loja,Monitores,suporte,1,119.00
+2026-11-28,Curitiba,80020-310,Elisa,site,Monitores,suporte,4,119.00
+2026-11-28,Curitiba,80020-310,Fábio,loja,Cabos,adaptador,8,29.90
+2026-11-28,Curitiba,80020-310,Fábio,telefone,Periféricos,teclado,4,89.90
+2026-11-28,Recife,50030-230,Carla,telefone,Cabos,adaptador,4,29.90
+2026-11-28,Recife,50030-230,Elisa,telefone,Papelaria,caderno,2,18.50
+2026-11-29,Belo Horizonte,30130-010,Diego,telefone,Monitores,monitor,8,899.00
+2026-11-29,Campinas,13010-001,Elisa,telefone,Papelaria,caderno,3,18.50
+2026-11-29,Curitiba,80020-310,Carla,site,Monitores,suporte,2,119.00
+2026-11-29,Recife,50030-230,Bruno,telefone,Papelaria,caneta,2,3.50
+2026-11-30,Belo Horizonte,30130-010,Carla,site,Periféricos,mouse,7,49.90
+2026-11-30,Curitiba,80020-310,Elisa,telefone,Periféricos,headset,1,129.90
+2026-12-01,Belo Horizonte,30130-010,Ana,site,Periféricos,teclado,3,89.90
+2026-12-01,Belo Horizonte,30130-010,Bruno,loja,Papelaria,caneta,7,3.50
+2026-12-01,Campinas,13010-001,Diego,loja,Cabos,adaptador,2,29.90
+2026-12-01,Campinas,13010-001,Fábio,telefone,Cabos,cabo,1,15.90
+2026-12-01,Curitiba,80020-310,Fábio,telefone,Cabos,adaptador,10,29.90
+2026-12-01,Recife,50030-230,Diego,telefone,Monitores,monitor,8,899.00
+2026-12-02,Belo Horizonte,30130-010,Fábio,site,Papelaria,caderno,4,18.50
+2026-12-02,Curitiba,80020-310,Bruno,telefone,Monitores,suporte,3,119.00
+2026-12-02,Recife,50030-230,Carla,loja,Periféricos,mouse,2,49.90
+2026-12-02,São Paulo,01001-000,Ana,loja,Periféricos,teclado,8,89.90
+2026-12-02,São Paulo,01001-000,Bruno,site,Monitores,suporte,8,119.00
+2026-12-03,Campinas,13010-001,Ana,loja,Monitores,monitor,10,899.00
+2026-12-03,Campinas,13010-001,Carla,loja,Periféricos,teclado,8,89.90
+2026-12-03,Curitiba,80020-310,Carla,loja,Monitores,suporte,4,119.00
+2026-12-03,Curitiba,80020-310,Carla,telefone,Periféricos,teclado,1,89.90
+2026-12-03,Recife,50030-230,Diego,telefone,Cabos,cabo,8,15.90
+2026-12-03,São Paulo,01001-000,Ana,loja,Cabos,adaptador,6,29.90
+2026-12-03,São Paulo,01001-000,Carla,telefone,Papelaria,caneta,4,3.50
+2026-12-03,São Paulo,01001-000,Fábio,site,Monitores,monitor,6,899.00
+2026-12-04,Campinas,13010-001,Carla,telefone,Papelaria,caderno,7,18.50
+2026-12-04,Campinas,13010-001,Elisa,telefone,Papelaria,caderno,5,18.50
+2026-12-04,Recife,50030-230,Carla,site,Monitores,suporte,8,119.00
+2026-12-04,São Paulo,01001-000,Bruno,site,Cabos,adaptador,4,29.90
+2026-12-05,Belo Horizonte,30130-010,Ana,telefone,Cabos,adaptador,8,29.90
+2026-12-05,Belo Horizonte,30130-010,Bruno,loja,Cabos,adaptador,3,29.90
+2026-12-05,Belo Horizonte,30130-010,Fábio,loja,Cabos,adaptador,1,29.90
+2026-12-05,Campinas,13010-001,Diego,site,Papelaria,caneta,10,3.50
+2026-12-05,Recife,50030-230,Ana,telefone,Papelaria,caneta,8,3.50
+2026-12-05,Recife,50030-230,Elisa,telefone,Periféricos,teclado,5,89.90
+2026-12-06,Curitiba,80020-310,Ana,telefone,Monitores,suporte,9,119.00
+2026-12-06,Recife,50030-230,Elisa,site,Monitores,monitor,8,899.00
+2026-12-06,Recife,50030-230,Fábio,loja,Monitores,monitor,1,899.00
+2026-12-07,Belo Horizonte,30130-010,Bruno,telefone,Cabos,cabo,1,15.90
+2026-12-07,Campinas,13010-001,Bruno,loja,Papelaria,caderno,4,18.50
+2026-12-07,Campinas,13010-001,Bruno,site,Periféricos,teclado,2,89.90
+2026-12-07,Campinas,13010-001,Fábio,loja,Papelaria,caneta,3,3.50
+2026-12-07,Campinas,13010-001,Fábio,telefone,Papelaria,caneta,5,3.50
+2026-12-07,Curitiba,80020-310,Ana,loja,Monitores,suporte,7,119.00
+2026-12-07,Curitiba,80020-310,Elisa,loja,Periféricos,teclado,5,89.90
+2026-12-07,Recife,50030-230,Fábio,loja,Cabos,adaptador,10,29.90
+2026-12-07,São Paulo,01001-000,Elisa,loja,Monitores,suporte,7,119.00
+2026-12-08,Campinas,13010-001,Ana,site,Periféricos,headset,10,129.90
+2026-12-08,Campinas,13010-001,Diego,site,Periféricos,teclado,7,89.90
+2026-12-08,Recife,50030-230,Carla,loja,Cabos,cabo,9,15.90
+2026-12-08,Recife,50030-230,Elisa,site,Papelaria,caderno,5,18.50
+2026-12-08,Recife,50030-230,Elisa,site,Periféricos,mouse,3,49.90
+2026-12-08,Recife,50030-230,Fábio,site,Cabos,cabo,1,15.90
+2026-12-08,São Paulo,01001-000,Bruno,telefone,Periféricos,mouse,3,49.90
+2026-12-08,São Paulo,01001-000,Elisa,telefone,Periféricos,teclado,3,89.90
+2026-12-09,Belo Horizonte,30130-010,Elisa,loja,Papelaria,caneta,9,3.50
+2026-12-09,Campinas,13010-001,Ana,telefone,Monitores,suporte,3,119.00
+2026-12-09,Campinas,13010-001,Carla,loja,Papelaria,caneta,4,3.50
+2026-12-09,Curitiba,80020-310,Diego,telefone,Cabos,cabo,5,15.90
+2026-12-09,Curitiba,80020-310,Diego,telefone,Monitores,monitor,10,899.00
+2026-12-09,São Paulo,01001-000,Bruno,telefone,Monitores,monitor,4,899.00
+2026-12-10,Campinas,13010-001,Ana,loja,Papelaria,caneta,5,3.50
+2026-12-10,Campinas,13010-001,Diego,site,Periféricos,headset,7,129.90
+2026-12-10,Campinas,13010-001,Elisa,site,Papelaria,caderno,3,18.50
+2026-12-10,Recife,50030-230,Ana,loja,Periféricos,headset,7,129.90
+2026-12-10,Recife,50030-230,Carla,loja,Papelaria,caderno,6,18.50
+2026-12-10,São Paulo,01001-000,Ana,loja,Papelaria,caderno,10,18.50
+2026-12-11,Campinas,13010-001,Carla,loja,Monitores,monitor,3,899.00
+2026-12-11,Campinas,13010-001,Elisa,loja,Periféricos,headset,1,129.90
+2026-12-11,Recife,50030-230,Bruno,loja,Papelaria,caneta,1,3.50
+2026-12-12,Belo Horizonte,30130-010,Bruno,loja,Monitores,monitor,1,899.00
+2026-12-12,Campinas,13010-001,Bruno,loja,Cabos,adaptador,4,29.90
+2026-12-12,Campinas,13010-001,Diego,loja,Monitores,monitor,6,899.00
+2026-12-12,Curitiba,80020-310,Ana,telefone,Monitores,monitor,6,899.00
+2026-12-12,Curitiba,80020-310,Diego,telefone,Periféricos,headset,1,129.90
+2026-12-12,Curitiba,80020-310,Elisa,site,Papelaria,caneta,10,3.50
+2026-12-12,Recife,50030-230,Elisa,site,Monitores,monitor,7,899.00
+2026-12-12,São Paulo,01001-000,Elisa,loja,Monitores,suporte,10,119.00
+2026-12-13,Belo Horizonte,30130-010,Bruno,site,Papelaria,caderno,5,18.50
+2026-12-13,Belo Horizonte,30130-010,Bruno,telefone,Monitores,suporte,7,119.00
+2026-12-13,Campinas,13010-001,Carla,site,Monitores,monitor,8,899.00
+2026-12-13,Campinas,13010-001,Diego,loja,Cabos,cabo,3,15.90
+2026-12-13,Campinas,13010-001,Diego,site,Periféricos,teclado,2,89.90
+2026-12-13,Curitiba,80020-310,Fábio,telefone,Periféricos,teclado,9,89.90
+2026-12-13,Recife,50030-230,Elisa,telefone,Monitores,suporte,2,119.00
+2026-12-13,São Paulo,01001-000,Ana,site,Cabos,cabo,10,15.90
+2026-12-14,Belo Horizonte,30130-010,Carla,site,Periféricos,mouse,1,49.90
+2026-12-14,Belo Horizonte,30130-010,Diego,telefone,Periféricos,teclado,8,89.90
+2026-12-14,Campinas,13010-001,Carla,loja,Cabos,adaptador,2,29.90
+2026-12-14,Campinas,13010-001,Diego,site,Papelaria,caderno,5,18.50
+2026-12-14,Curitiba,80020-310,Ana,telefone,Periféricos,teclado,8,89.90
+2026-12-14,Curitiba,80020-310,Elisa,site,Periféricos,teclado,8,89.90
+2026-12-14,São Paulo,01001-000,Ana,loja,Monitores,monitor,9,899.00
+2026-12-15,Campinas,13010-001,Carla,telefone,Monitores,suporte,7,119.00
+2026-12-16,Belo Horizonte,30130-010,Diego,telefone,Papelaria,caneta,7,3.50
+2026-12-16,Campinas,13010-001,Carla,telefone,Papelaria,caneta,1,3.50
+2026-12-16,Campinas,13010-001,Diego,site,Papelaria,caneta,8,3.50
+2026-12-16,Campinas,13010-001,Diego,telefone,Papelaria,caneta,4,3.50
+2026-12-16,Campinas,13010-001,Elisa,telefone,Cabos,cabo,1,15.90
+2026-12-16,Curitiba,80020-310,Elisa,loja,Papelaria,caneta,9,3.50
+2026-12-16,Curitiba,80020-310,Fábio,telefone,Papelaria,caneta,5,3.50
+2026-12-16,Recife,50030-230,Diego,site,Monitores,monitor,1,899.00
+2026-12-16,São Paulo,01001-000,Bruno,loja,Monitores,suporte,8,119.00
+2026-12-16,São Paulo,01001-000,Bruno,site,Papelaria,caneta,8,3.50
+2026-12-17,Campinas,13010-001,Ana,site,Monitores,suporte,2,119.00
+2026-12-17,Campinas,13010-001,Bruno,telefone,Papelaria,caneta,10,3.50
+2026-12-17,Curitiba,80020-310,Bruno,loja,Periféricos,teclado,1,89.90
+2026-12-17,Curitiba,80020-310,Fábio,telefone,Monitores,suporte,3,119.00
+2026-12-17,São Paulo,01001-000,Bruno,site,Papelaria,caneta,2,3.50
+2026-12-18,Belo Horizonte,30130-010,Ana,site,Periféricos,teclado,9,89.90
+2026-12-18,Campinas,13010-001,Ana,site,Monitores,suporte,9,119.00
+2026-12-18,Campinas,13010-001,Ana,telefone,Papelaria,caneta,9,3.50
+2026-12-18,Campinas,13010-001,Bruno,loja,Cabos,adaptador,5,29.90
+2026-12-18,Curitiba,80020-310,Diego,telefone,Monitores,monitor,8,899.00
+2026-12-18,São Paulo,01001-000,Bruno,site,Cabos,adaptador,9,29.90
+2026-12-18,São Paulo,01001-000,Carla,site,Cabos,adaptador,5,29.90
+2026-12-19,Belo Horizonte,30130-010,Diego,loja,Periféricos,teclado,6,89.90
+2026-12-19,Belo Horizonte,30130-010,Fábio,telefone,Cabos,adaptador,8,29.90
+2026-12-19,Campinas,13010-001,Carla,telefone,Cabos,adaptador,1,29.90
+2026-12-19,Campinas,13010-001,Diego,site,Cabos,adaptador,3,29.90
+2026-12-19,Curitiba,80020-310,Diego,site,Papelaria,caderno,9,18.50
+2026-12-19,Curitiba,80020-310,Elisa,loja,Cabos,cabo,1,15.90
+2026-12-19,Curitiba,80020-310,Elisa,site,Cabos,cabo,5,15.90
+2026-12-19,Recife,50030-230,Carla,site,Papelaria,caneta,3,3.50
+2026-12-19,São Paulo,01001-000,Carla,site,Periféricos,teclado,5,89.90
+2026-12-20,Campinas,13010-001,Fábio,loja,Papelaria,caderno,1,18.50
+2026-12-20,Curitiba,80020-310,Elisa,site,Cabos,adaptador,2,29.90
+2026-12-20,Curitiba,80020-310,Fábio,telefone,Cabos,adaptador,6,29.90
+2026-12-21,Belo Horizonte,30130-010,Ana,telefone,Cabos,cabo,9,15.90
+2026-12-21,Recife,50030-230,Elisa,site,Periféricos,headset,7,129.90
+2026-12-21,São Paulo,01001-000,Bruno,loja,Papelaria,caneta,9,3.50
+2026-12-21,São Paulo,01001-000,Bruno,telefone,Cabos,cabo,1,15.90
+2026-12-21,São Paulo,01001-000,Carla,loja,Periféricos,headset,7,129.90
+2026-12-21,São Paulo,01001-000,Diego,site,Monitores,suporte,9,119.00
+2026-12-22,Curitiba,80020-310,Ana,telefone,Periféricos,mouse,2,49.90
+2026-12-22,Recife,50030-230,Ana,telefone,Papelaria,caderno,6,18.50
+2026-12-22,São Paulo,01001-000,Bruno,loja,Monitores,suporte,6,119.00
+2026-12-22,São Paulo,01001-000,Elisa,site,Cabos,adaptador,8,29.90
+2026-12-22,São Paulo,01001-000,Fábio,telefone,Periféricos,headset,10,129.90
+2026-12-23,Belo Horizonte,30130-010,Bruno,loja,Cabos,cabo,4,15.90
+2026-12-23,Campinas,13010-001,Ana,telefone,Papelaria,caderno,7,18.50
+2026-12-23,Campinas,13010-001,Diego,loja,Papelaria,caneta,4,3.50
+2026-12-23,São Paulo,01001-000,Ana,loja,Periféricos,mouse,9,49.90
+2026-12-23,São Paulo,01001-000,Diego,site,Cabos,adaptador,2,29.90
+2026-12-24,Recife,50030-230,Bruno,site,Monitores,suporte,7,119.00
+2026-12-24,Recife,50030-230,Elisa,telefone,Papelaria,caneta,1,3.50
+2026-12-25,Belo Horizonte,30130-010,Ana,telefone,Cabos,adaptador,5,29.90
+2026-12-25,Belo Horizonte,30130-010,Carla,telefone,Periféricos,mouse,8,49.90
+2026-12-25,Belo Horizonte,30130-010,Diego,site,Periféricos,teclado,9,89.90
+2026-12-25,Campinas,13010-001,Carla,loja,Cabos,cabo,4,15.90
+2026-12-25,Curitiba,80020-310,Elisa,site,Monitores,suporte,1,119.00
+2026-12-25,Recife,50030-230,Carla,telefone,Papelaria,caderno,10,18.50
+2026-12-25,Recife,50030-230,Diego,site,Periféricos,teclado,10,89.90
+2026-12-25,Recife,50030-230,Elisa,loja,Cabos,adaptador,3,29.90
+2026-12-26,Curitiba,80020-310,Carla,loja,Papelaria,caneta,8,3.50
+2026-12-26,Curitiba,80020-310,Fábio,loja,Periféricos,mouse,3,49.90
+2026-12-26,Recife,50030-230,Elisa,loja,Monitores,monitor,5,899.00
+2026-12-26,São Paulo,01001-000,Diego,telefone,Papelaria,caneta,9,3.50
+2026-12-27,Belo Horizonte,30130-010,Elisa,site,Monitores,suporte,1,119.00
+2026-12-27,Campinas,13010-001,Ana,site,Periféricos,mouse,6,49.90
+2026-12-27,Curitiba,80020-310,Diego,site,Cabos,adaptador,5,29.90
+2026-12-27,Recife,50030-230,Diego,site,Monitores,suporte,2,119.00
+2026-12-28,Belo Horizonte,30130-010,Ana,telefone,Periféricos,headset,1,129.90
+2026-12-28,Campinas,13010-001,Carla,site,Periféricos,headset,10,129.90
+2026-12-28,Campinas,13010-001,Diego,loja,Monitores,monitor,4,899.00
+2026-12-28,Campinas,13010-001,Diego,telefone,Monitores,monitor,4,899.00
+2026-12-28,Campinas,13010-001,Elisa,loja,Periféricos,teclado,8,89.90
+2026-12-28,Curitiba,80020-310,Ana,loja,Cabos,adaptador,6,29.90
+2026-12-28,São Paulo,01001-000,Diego,site,Papelaria,caneta,5,3.50
+2026-12-29,Belo Horizonte,30130-010,Fábio,telefone,Monitores,monitor,5,899.00
+2026-12-29,Campinas,13010-001,Bruno,site,Cabos,adaptador,4,29.90
+2026-12-29,Recife,50030-230,Elisa,site,Monitores,suporte,10,119.00
+2026-12-30,Curitiba,80020-310,Ana,telefone,Cabos,cabo,10,15.90
+2026-12-30,Curitiba,80020-310,Fábio,telefone,Papelaria,caderno,1,18.50
+2026-12-30,Recife,50030-230,Carla,loja,Papelaria,caderno,4,18.50
+2026-12-30,Recife,50030-230,Carla,loja,Periféricos,teclado,9,89.90
