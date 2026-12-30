@@ -1,0 +1,388 @@
+﻿### semana01/ex01_km_milha.py
+nm_kilo = float(input('Digite o valor em km: '))
+kilo_milhas = nm_kilo * 0.621371
+print(f'O valor em milhas é: {kilo_milhas:.2f}')
+### semana01/ex02_conv_temperatura.py
+temp_celsius = float(input("Digite a temperatura em Celsius: "))
+temp_fahrenheit = (temp_celsius * 9/5) + 32
+print(f"A temperatura em Fahrenheit é: {temp_fahrenheit:.2f}") 
+### semana01/ex03_tipos.py
+print(type("5"))   # texto entre aspas
+print(type(5))     # número inteiro
+print(type(5.0))   # número com casa decimal
+print(type(True))  # verdadeiro/falso
+### semana01/ex04_par_impar.py
+numero_inteiro = int(input("Digite um número inteiro: "))
+if numero_inteiro % 2 == 0:
+    print(f"O número {numero_inteiro} é par.")
+else:
+    print(f"O número {numero_inteiro} é ímpar.")
+### semana01/ex05_temperatura.py
+temperatura = float(input("Digite a temperatura em Celsius: "))
+if temperatura > 30:
+    print("Está quente!")
+elif temperatura >= 15:
+    print("Está agradável!")
+else:
+    print("Está frio!")
+### semana01/ex06_senha.py
+senha = input("Digite a senha: ")
+while senha != "python":
+    print("Senha incorreta. Tente novamente.")
+    senha = input("Digite a senha: ")
+print("Acesso permitido.")
+### semana01/ex07_tabuada.py
+nm_tabuada = int(input('Digite o valor da tabuada: '))
+for i in range(1, 11):
+    resultado = nm_tabuada * i
+    print(f'{nm_tabuada} x {i} = {resultado}')
+### semana01/ex08_somatorio.py
+total = 0
+for i in range(1, 101):
+    total += i
+print(f"A soma dos números de 1 a 100 é: {total}")
+### semana01/ex09_conversor.py
+def km_para_milhas(km_milhas):
+    """Converts kilometers to miles."""
+    return km_milhas * 0.621371
+
+def c_para_f(celsius):
+    """Converts Celsius to Fahrenheit."""
+    return (celsius * 9/5) + 32
+
+def kg_para_libras(kg):
+    """Converts kilograms to pounds."""
+    return kg * 2.20462
+
+while True:
+    print("Escolha uma opção:")
+    print("1. Converter km para milhas")
+    print("2. Converter Celsius para Fahrenheit")
+    print("3. Converter kg para libras")
+    print("4. Sair")
+
+    opcao = input("Digite o número da opção desejada: ")
+
+    if opcao == "1":
+        km = float(input("Digite a distância em quilômetros: "))
+        milhas = km_para_milhas(km)
+        print(f"{km} km é igual a {milhas:.2f} milhas.")
+    elif opcao == "2":
+        celsius = float(input("Digite a temperatura em Celsius: "))
+        fahrenheit = c_para_f(celsius)
+        print(f"{celsius}°C é igual a {fahrenheit:.2f}°F.")
+    elif opcao == "3":
+        kg = float(input("Digite o peso em quilogramas: "))
+        libras = kg_para_libras(kg)
+        print(f"{kg} kg é igual a {libras:.2f} libras.")
+    elif opcao == "4":
+        print("Saindo do programa.")
+        break
+    else:
+        print("Opção inválida. Tente novamente.")
+### semana02/ex01_aquecimento.py
+# 1) print x return: sem return, a função devolve None
+def dobro_print(n):
+    print(n * 2)      # só mostra na tela
+
+def dobro_return(n):
+    return n * 2      # entrega o valor para quem chamou
+
+x = dobro_print(5)    # mostra 10, mas x recebe None
+y = dobro_return(5)   # y recebe 10
+print(x, y)           # None 10
+
+# 2) input() sempre devolve texto: converter antes de fazer conta
+km = float(input("Km: "))
+print(km * 0.621371)
+
+# 3) while True só termina com break
+while True:
+    opcao = input("Digite 0 para sair: ")
+    if opcao == "0":  # aspas: input devolve texto
+        break
+### semana02/ex02_lista.py
+venda = {"produto": "chip", "valor": 10.5}  # chave → valor
+print(venda["produto"])          # acessa pela chave, não pela posição
+venda["qtd"] = 3                 # adiciona chave nova
+print(venda.get("desconto", 0))  # chave que não existe: devolve 0 em vez de erro
+for chave, valor in venda.items():
+    print(chave, "=", valor)
+### semana02/ex03_dict.py
+venda = {"produto": "chip", "valor": 10.5}  # chave → valor
+print(venda["produto"])          # acessa pela chave, não pela posição
+venda["qtd"] = 3                 # adiciona chave nova
+print(venda.get("desconto", 0))  # chave que não existe: devolve 0 em vez de erro
+for chave, valor in venda.items():
+    print(chave, "=", valor)
+print(venda["desconto"])
+### semana02/ex04_total.py
+lista = [{"produto": "chip", "valor": 10.5, "qtd": 3},  # chave → valor
+          {"produto": "celular", "valor": 20.0, "qtd": 2},  # adiciona no fim
+          {"produto": "tablet", "valor": 7.25, "qtd": 1}] # adiciona no fim
+
+for item in lista:
+    print(item["produto"], item["valor"], item["qtd"])
+
+def total(lista):
+    soma = 0
+    for item in lista:
+        soma += item["valor"] * item["qtd"]
+    return soma
+
+print(total(lista))
+### semana02/ex05_ler_csv.py
+import csv  # módulo padrão do Python, não precisa instalar
+
+# with fecha o arquivo sozinho no fim do bloco
+with open("semana02/vendas.csv", encoding="utf-8") as arquivo:
+    leitor = csv.DictReader(arquivo)  # usa a 1ª linha como chaves
+    for linha in leitor:
+        print(linha)                  # cada linha vira um dict
+        print(type(linha["valor"]))   # repare no tipo
+### semana02/ex06_lista_csv.py
+import csv
+
+linhas = [] # lista vazia para armazenar as linhas do CSV
+with open("semana02/vendas.csv", encoding="utf-8") as arquivo:
+    leitor = csv.DictReader(arquivo)
+    for linha in leitor:
+        linhas.append(linha)
+
+print(len(linhas))  # imprime a quantidade de linhas lidas
+print(linhas[0])    # imprime a primeira linha
+print(linhas[0]['produto']) # imprime o valor da coluna 'produto' da primeira linha
+
+total = 0
+for linha in linhas:                 # percorre a caixa que você encheu
+    total += float(linha["valor"])   # texto vira número antes de somar
+
+print(f"Soma: {total:.2f}")          # :.2f = 2 casas decimais
+print(f"Média: {total/len(linhas):.2f}")  # média = soma / quantidade
+
+valores = []
+for linha in linhas:
+    valores.append(float(linha["valor"]))  # só os números, já convertidos
+
+print(valores)
+print(f"Mínimo: {min(valores):.2f}")
+print(f"Máximo: {max(valores):.2f}")
+### semana02/ex07_resumo_csv.py
+import csv
+
+def ler_csv(caminho):
+    linhas = []
+    with open(caminho, encoding="utf-8") as arquivo:
+        for linha in csv.DictReader(arquivo):
+            linhas.append(linha)
+    return linhas            # entrega a caixa cheia para quem chamou
+
+def resumir(dados):
+    valores = []
+    for linha in dados:  # 1. monte a lista valores (igual ao degrau 5, trocando linhas por dados)
+        valores.append(float(linha["valor"]))
+    # 2. imprima linhas, soma, média, mínimo e máximo
+    print(f"Linhas: {len(dados)}")
+    print(f"Soma: {sum(valores):.2f}")
+    print(f"Média: {sum(valores)/len(valores):.2f}")
+    print(f"Mínimo: {min(valores):.2f}")
+    print(f"Máximo: {max(valores):.2f}")
+
+# fora das funções (sem recuo): aqui é que tudo roda
+dados = ler_csv("semana02/vendas.csv")
+resumir(dados)
+### semana02/ex08_escreve_resumo.py
+import csv
+
+def ler_csv(caminho):
+    linhas = []
+    with open(caminho, encoding="utf-8") as arquivo:
+        for linha in csv.DictReader(arquivo):
+            linhas.append(linha)
+    return linhas    
+
+
+def resumir(dados):
+    valores = []
+    for linha in dados:
+        valores.append(float(linha["valor"]))
+    return {                                   # entrega, não mostra
+        "linhas": len(dados),
+        "soma": round(sum(valores), 2),
+        "media": round(sum(valores) / len(valores), 2),
+        "minimo": min(valores),
+        "maximo": max(valores),
+    }
+
+def salvar_resumo(resumo, caminho):
+    with open(caminho, "w", newline="", encoding="utf-8") as arquivo:
+        escritor = csv.writer(arquivo)
+        escritor.writerow(["metrica", "valor"])     # cabeçalho
+        for chave, valor in resumo.items():        # .items() = pares chave/valor
+            escritor.writerow([chave, valor])       # uma linha por métrica
+
+dados = ler_csv("semana02/vendas.csv")
+resumo = resumir(dados)
+print(resumo)                                        # confere na tela
+salvar_resumo(resumo, "semana02/resumo.csv")
+### semana02/ex09_return.py
+def soma(a, b):
+    return a + b
+
+##x = soma(1, 1)
+x = soma(50, 50)
+print(x)          # confira: 100
+### semana03/ex01_pandas.py
+import pandas as pd # pd é apelido para pandas
+
+df = pd.read_csv('semana02/vendas.csv') # df é o nome do DataFrame
+
+print(df.head(3)) # mostra as 3 primeiras linhas do DataFrame
+print(f"Soma dos valores da coluna 'valor': {df['valor'].sum():.1f}") # soma os valores da coluna 'valor'
+print(f"Média dos valores da coluna 'valor': {df['valor'].mean():.1f}") # calcula a média dos valores da coluna 'valor'
+print(f"Máximo valor da coluna 'valor': {df['valor'].max():.1f}") # mostra o maior valor da coluna 'valor'
+print(f"Mínimo valor da coluna 'valor': {df['valor'].min():.1f}") # mostra o menor valor da coluna 'valor'
+
+df[df['valor'] > 20] # filtra as linhas onde o valor é maior que 20
+print(len(df))  # mostra o número de linhas do DataFrame
+
+mais_caros = df[df['valor'] > 20] # cria um novo DataFrame com os valores maiores que 20
+print(f"DataFrame com os valores maiores que 20:\n{mais_caros}") # mostra o novo DataFrame
+print(f"Número de linhas do DataFrame 'mais_caros': {len(mais_caros)}") # mostra o número de linhas do novo DataFrame
+
+maiores_qtds = df[df['qtd'] >= 2] # cria um novo DataFrame com as quantidades maiores ou iguais a 2
+print(f"DataFrame com as quantidades maiores ou iguais a 2:\n{maiores_qtds}") # mostra o novo DataFrame
+print(f"Número de linhas do DataFrame 'maiores_qtds': {len(maiores_qtds)}") # mostra o número de linhas do novo DataFrame
+
+df['total'] = df['valor'] * df['qtd'] # cria uma nova coluna 'total' com o valor total de cada venda
+print(f"DataFrame com a nova coluna 'total':\n{df}") # mostra o DataFrame com a nova coluna
+
+por_produto = df.groupby("produto")["total"].sum().reset_index(name="total")
+print(f"Total de vendas por produto:\n{por_produto}") # mostra o total de vendas por produto
+
+ranking = por_produto.sort_values('total', ascending=False) # ordena os produtos pelo total de vendas em ordem decrescente
+print(f"Ranking de produtos por total de vendas:\n{ranking}") # mostra o ranking
+### semana03/ex02_grafico.py
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('semana02/vendas.csv')
+
+df['total'] = df['qtd'] * df['valor']
+
+
+##criando grafico por produto
+
+agrupado_produto = df.groupby('produto')['total'].sum().reset_index(name='total')
+agrupado_produto = agrupado_produto.sort_values('total', ascending=True)
+agrupado_produto.plot(x='produto',y='total', kind = 'barh', legend = False)
+plt.title('Total por Produto')
+plt.ylabel('Valor')
+plt.tight_layout()
+plt.savefig('semana03/agrupado_prod.png')
+plt.show()
+### semana03/ex03_grafico_2.py
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('semana02/vendas.csv')
+
+df['total'] = df['qtd'] * df['valor']
+
+agrupado_data = df.groupby('data')['total'].sum().reset_index(name='total')
+
+print(agrupado_data)
+
+agrupado_data.plot(x='data',y='total', kind='bar', legend=False, color='orange')
+plt.title('Total por Data')
+plt.ylabel('Valor')
+plt.tight_layout()
+plt.savefig('semana03/agrupado_data.png')
+plt.show()
+### semana03/ex03_grafico_3.py
+import pandas as pd
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('semana02/vendas.csv')
+
+df['total'] = df['qtd'] * df['valor']
+
+
+##criando grafico por produto
+
+agrupado_produto = df.groupby('produto')['total'].sum().reset_index(name='total')
+agrupado_produto = agrupado_produto.sort_values('total', ascending=True)
+
+
+
+##criando grafico por data
+
+agrupado_data = df.groupby('data')['total'].sum().reset_index(name='total')
+
+
+
+
+fig, (esquerda, direita) = plt.subplots(1,2,figsize=(12,5))
+
+agrupado_data.plot(x='data',y='total', kind='bar', legend=False, color='orange', ax=esquerda)
+agrupado_produto.plot(x='produto',y='total', kind = 'barh', legend = False, ax=direita)
+
+plt.tight_layout()
+plt.show()
+### semana04/ex01_api.py
+import requests                      # biblioteca que fala com APIs
+
+url = "https://viacep.com.br/ws/20040002/json/"
+resposta = requests.get(url, timeout=10)   # GET = pedir dados (tipo um SELECT)
+print(resposta.status_code)          # 200
+
+dados = resposta.json()              # JSON vira dicionário
+print(dados["logradouro"])           # Praça da Sé
+print(dados["localidade"])           # São Paulo
+print(f'{dados["localidade"]}/{dados["uf"]}')   # São Paulo/SP
+
+print(dados)
+### semana04/ex02_busca_end.py
+import requests
+
+def buscar_cep(cep):
+    url = f"https://viacep.com.br/ws/{cep}/json/"
+    resposta = requests.get(url, timeout=10)
+    resposta.raise_for_status()
+    return resposta.json()
+
+cep = input("Digite o CEP: ").strip().replace("-", "")
+
+if len(cep) != 8 or not cep.isdigit():
+    print("CEP inválido: digite 8 números.")
+else:
+    try:
+        dados = buscar_cep(cep)
+        if "erro" in dados:
+            print("CEP não encontrado.")
+        else:
+            print(f'{dados["logradouro"]}, {dados["bairro"]}')
+            print(f'{dados["localidade"]}/{dados["uf"]}')
+    except requests.RequestException:
+        print("Não consegui consultar. Verifique a internet.")
+### semana04/ex03_completar_end.py
+import requests
+import pandas as pd
+
+def buscar_cep(cep):
+    url = f'https://viacep.com.br/ws/{cep.replace('-','')}/json/'
+    resposta = requests.get(url, timeout=10)
+    resposta.raise_for_status()
+    return resposta.json()
+
+def completar_endereco(df):
+    enderecos = {}
+    for cep in df['cep'].unique():
+        enderecos[cep] = buscar_cep(cep)
+    for coluna in ['logradouro','bairro','uf']:
+        df[coluna] = df['cep'].map(lambda cep: enderecos[cep].get(coluna,''))
+    return df
+
+vendas = pd.read_csv('semana04/vendas_grande.csv')
+vendas = completar_endereco(vendas)
+vendas.to_csv('semana04/vendas_com_endereco.csv', index=False, encoding= 'utf-8-sig')
