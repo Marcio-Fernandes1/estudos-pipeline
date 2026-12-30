@@ -75,18 +75,18 @@ def exemplo_escrita_csv(caminho_arquivo_saida, dados):
         print(f"Arquivo '{caminho_arquivo_saida}' gravado com sucesso!")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__": 
     # Teste prático do fluxo
     # Criando um CSV temporário para demonstração
-    with open('vendas_demo.csv', mode='w', newline='', encoding='utf-8') as f:
-        f.write("data,produto,qtd,valor\n")
-        f.write("2026-12-01,cafe,2,5.00\n")
-        f.write("2026-12-01,pao,1,8.00\n")
-        f.write("2026-12-02,cafe,3,5.00\n")
-        f.write("2026-12-02,queijo,1,30.00\n")
+    #with open('exemplos_notebooklm/vendas_demo.csv', mode='w', newline='', encoding='utf-8') as f
+    #    f.write("data,produto,qtd,valor\n")
+    #    f.write("2026-12-01,cafe,2,5.00\n")
+    #    f.write("2026-12-01,pao,1,8.00\n")
+    #    f.write("2026-12-02,cafe,3,5.00\n")
+    #    f.write("2026-12-02,queijo,1,30.00\n")
 
-    dados, total = exemplo_leitura_e_filtro('vendas_demo.csv')
+    dados, total = exemplo_leitura_e_filtro('semana04/vendas_grande.csv')
     print(f"Linhas filtradas (qtd >= 2): {len(dados)}")
-    print(f"Faturamento Total Filtrado: R$ {total:.2f}")
+    print(f"Faturamento Total Filtrado: R$ {total:,.2f}")
     
-    exemplo_escrita_csv('relatorio_vendas.csv', dados)
+    exemplo_escrita_csv('exemplos_notebooklm/relatorio_vendas.csv', dados)
